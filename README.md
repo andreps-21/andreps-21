@@ -1,32 +1,34 @@
 # Olá, eu sou o André Sousa 👋
 
-**Fundador & Principal Engenheiro na [Gooding Solutions](https://gooding.solutions)** · Palmas, TO — Brasil
-
-Construo **engenharia de software, plataformas SaaS, integrações, IA aplicada e OaaS (Operations as a Service)** para empresas B2B que querem escalar a operação com eficiência.
+### DevOps Engineer | Cloud | CI/CD | Linux | Docker | Kubernetes
+Base complementar em **Engenharia Full-Stack** e **IA aplicada à automação e operações (OaaS)** · Fundador da [Gooding Solutions](https://gooding.solutions) · Palmas, TO — Brasil
 
 ---
 
-## 🚀 Ecossistema & Produtos
+## 🧭 Sobre mim
 
-| Produto | O que é |
+Bacharel em **Ciência da Computação** (2024), com **mais de 10 anos de experiência em TI e infraestrutura** (desde 2016). Atuo em ambientes de produção com administração Linux, cloud (DigitalOcean, Azure), containerização e orquestração (Docker, Docker Swarm, Kubernetes), proxy reverso e edge (Nginx, Cloudflare, DNS, SSL/TLS), CI/CD (GitHub Actions, GitLab CI/CD), monitoramento (Zabbix), automação (Bash/Shell Script) e bancos de dados (PostgreSQL, MySQL, SQL Server, Redis).
+
+---
+
+## 💼 Experiência em destaque
+
+- **Unimed Palmas** — Infraestrutura Linux, automação de quiosques Raspberry Pi 5 com scripts de provisionamento e recuperação, e desenvolvimento do **Goosign** (gestão documental e assinaturas, com integração Tasy e certificado A1).
+- **Gooding Solutions** — Fundador / DevOps / Full-Stack: provisionamento de servidores cloud Linux, Docker, Nginx, Cloudflare, SSL/TLS, automação de deploys e PostgreSQL/MySQL, além do ecossistema de produtos **Orbiq/Genesis**, **Gooding Messaging**, **G-Place**, **Gooding Cobrança**, **G-Monitora** e **Goombo**.
+- **DIX Digital** (2021–2025) — DevOps / Infraestrutura: Linux em produção e staging, DigitalOcean, Azure, Docker, Docker Swarm, Kubernetes, Nginx, backups, segurança e automação de deploys.
+
+---
+
+## 🛠️ Stack
+
+| Área | Tecnologias |
 | --- | --- |
-| **Orbiq / Genesis** | CMS e plataforma OaaS com geração e operação automatizada por IA. |
-| **Gooding Messaging** | Plataforma de mensageria e atendimento WhatsApp/omnichannel para B2B. |
-| **G-Place** | Plataforma web e gestão operacional. |
-| **Gooding Cobrança** | Gestão financeira, cobranças e automação de NFS-e. |
-| **G-Monitora** | Monitoramento e gestão sanitária/operacional. |
-| **Goombo** | Plataforma digital e integrações. |
-
----
-
-## 🛠️ Stack principal
-
-- **Frontend:** TypeScript · Next.js · React
-- **Backend:** NestJS · PHP · Laravel
-- **Dados:** PostgreSQL · MySQL
-- **Infraestrutura:** Linux · Cloud · Vercel
-- **Integrações:** APIs REST · Webhooks
-- **IA aplicada** a produtos e operações
+| **DevOps, Containers & CI/CD** | Docker · Docker Swarm · Kubernetes · GitHub Actions · GitLab CI/CD |
+| **Cloud, Redes & Infraestrutura** | Linux · Windows Server · DigitalOcean · Azure · Nginx · Cloudflare · DNS · SSL/TLS · SSH |
+| **Automação & Monitoramento** | Bash · Shell Script · Zabbix · análise de logs · troubleshooting · automação de deploys |
+| **Bancos de Dados & Cache** | PostgreSQL · MySQL · SQL Server · Redis |
+| **Desenvolvimento & Integrações** | PHP · Laravel · Node.js · NestJS · TypeScript · React · Next.js · APIs REST |
+| **IA Aplicada & Automação** | LLMs · RAG · agentes autônomos · sistemas multiagentes · automação inteligente (OaaS) |
 
 ---
 
